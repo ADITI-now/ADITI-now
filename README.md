@@ -1,16 +1,39 @@
-## Hi there 👋
+Aditi
 
-<!--
-**ADITI-now/ADITI-now** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Development | Python | JavaScript | Java
 
-Here are some ideas to get you started:
+I'm currently learning software development with a focus on programming fundamentals, backend development and open-source contribution.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Interests
+
+- Python Programming
+- JavaScript & Backend Development
+- Data Structures and Algorithms (Java)
+- Web Development
+- Open Source Software
+
+Projects
+
+Smart Expense Tracker
+
+- A Python-based expense tracking application.
+- Uses file handling to manage expenses and provide spending insights.
+
+Personal Portfolio
+
+- A personal portfolio website built with HTML and CSS.
+
+Scam Radar
+
+- A project focused on scam awareness and identification.
+
+Currently Working On
+
+- Improving problem-solving skills.
+- Building practical development projects.
+- Learning Git and GitHub workflows.
+- Exploring open-source communities.
+
+Connect
+
+"GitHub" (https://github.com/ADITI-now)
